@@ -1,0 +1,140 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "black": 900
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-5xl tracking-tight font-bold",
+      "h2": "text-3xl md:text-4xl tracking-tight font-semibold",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground"
+    },
+    "instructions": "Import fonts from Google Fonts in index.css. Use Manrope for all headings to give a modern institutional feel. Use Inter for body text for maximum legibility."
+  },
+  "colors": {
+    "theme_strategy": "Institutional Trust",
+    "light_mode": {
+      "background": "hsl(210, 40%, 98%)",
+      "foreground": "hsl(222, 47%, 11%)",
+      "card": "hsl(0, 0%, 100%)",
+      "card_foreground": "hsl(222, 47%, 11%)",
+      "popover": "hsl(0, 0%, 100%)",
+      "popover_foreground": "hsl(222, 47%, 11%)",
+      "primary": "hsl(221, 83%, 53%)",
+      "primary_foreground": "hsl(210, 40%, 98%)",
+      "secondary": "hsl(210, 40%, 96.1%)",
+      "secondary_foreground": "hsl(222, 47%, 11%)",
+      "muted": "hsl(210, 40%, 96.1%)",
+      "muted_foreground": "hsl(215.4, 16.3%, 46.9%)",
+      "accent": "hsl(210, 40%, 96.1%)",
+      "accent_foreground": "hsl(222, 47%, 11%)",
+      "destructive": "hsl(0, 84.2%, 60.2%)",
+      "destructive_foreground": "hsl(210, 40%, 98%)",
+      "border": "hsl(214.3, 31.8%, 91.4%)",
+      "input": "hsl(214.3, 31.8%, 91.4%)",
+      "ring": "hsl(221, 83%, 53%)"
+    },
+    "dark_mode": {
+      "background": "hsl(222, 47%, 11%)",
+      "foreground": "hsl(210, 40%, 98%)",
+      "card": "hsl(222, 47%, 11%)",
+      "card_foreground": "hsl(210, 40%, 98%)",
+      "popover": "hsl(222, 47%, 11%)",
+      "popover_foreground": "hsl(210, 40%, 98%)",
+      "primary": "hsl(217, 91%, 60%)",
+      "primary_foreground": "hsl(222, 47%, 11%)",
+      "secondary": "hsl(217, 19%, 27%)",
+      "secondary_foreground": "hsl(210, 40%, 98%)",
+      "muted": "hsl(217, 19%, 27%)",
+      "muted_foreground": "hsl(215, 20.2%, 65.1%)",
+      "accent": "hsl(217, 19%, 27%)",
+      "accent_foreground": "hsl(210, 40%, 98%)",
+      "destructive": "hsl(0, 62.8%, 30.6%)",
+      "destructive_foreground": "hsl(210, 40%, 98%)",
+      "border": "hsl(217, 19%, 27%)",
+      "input": "hsl(217, 19%, 27%)",
+      "ring": "hsl(224.3, 76.3%, 48%)"
+    },
+    "status_colors": {
+      "approved": "text-emerald-600 bg-emerald-50 border-emerald-200 dark:text-emerald-400 dark:bg-emerald-950/50 dark:border-emerald-900",
+      "pending": "text-amber-600 bg-amber-50 border-amber-200 dark:text-amber-400 dark:bg-amber-950/50 dark:border-amber-900",
+      "rejected": "text-rose-600 bg-rose-50 border-rose-200 dark:text-rose-400 dark:bg-rose-950/50 dark:border-rose-900",
+      "out": "text-orange-600 bg-orange-50 border-orange-200 dark:text-orange-400 dark:bg-orange-950/50 dark:border-orange-900",
+      "in": "text-blue-600 bg-blue-50 border-blue-200 dark:text-blue-400 dark:bg-blue-950/50 dark:border-blue-900"
+    }
+  },
+  "layout": {
+    "spacing_system": "Generous. Use p-6 or p-8 for cards. Gap-6 for grids.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_strategies": {
+      "dashboard_bento": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "form_layout": "max-w-2xl mx-auto space-y-8",
+      "login_split": "grid grid-cols-1 lg:grid-cols-2 h-screen w-full"
+    },
+    "border_radius": "rounded-xl"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8 rounded-lg font-medium transition-all shadow-sm hover:shadow-md",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-11 px-8 rounded-lg font-medium",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-11 px-4 rounded-lg"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground rounded-xl border shadow-sm hover:shadow-md transition-shadow duration-200",
+      "interactive": "cursor-pointer hover:border-primary/50 transition-colors"
+    },
+    "inputs": {
+      "base": "h-11 rounded-lg border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "badges": {
+      "base": "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2"
+    }
+  },
+  "images": {
+    "login_hero": {
+      "url": "https://images.unsplash.com/photo-1764058415544-6c5bd4659a88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwY2FtcHVzJTIwYnVpbGRpbmclMjBleHRlcmlvcnxlbnwwfHx8fDE3Njg1NTA1NzJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Modern university campus building",
+      "usage": "Right side of login screen, full height, with blue overlay"
+    },
+    "library_scene": {
+      "url": "https://images.unsplash.com/photo-1718327453695-4d32b94c90a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxjb2xsZWdlJTIwc3R1ZGVudHMlMjBzdHVkeWluZyUyMGluJTIwbGlicmFyeXxlbnwwfHx8fDE3Njg1NTA1NzV8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Students studying in library",
+      "usage": "Banner for student dashboard"
+    },
+    "campus_night": {
+      "url": "https://images.unsplash.com/photo-1764955210511-64fa119fe0ef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwY2FtcHVzJTIwYnVpbGRpbmclMjBleHRlcmlvcnxlbnwwfHx8fDE3Njg1NTA1NzJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Campus at night",
+      "usage": "Alternative login image or security dashboard background"
+    }
+  },
+  "universal_guidelines": {
+    "anti_ai_rules": [
+      "Do not use generic gradients. Use solid, confident colors.",
+      "Avoid 'Inter' for headings. Use 'Manrope'.",
+      "Do not center everything. Use strong left alignment for forms and data.",
+      "Use generous padding. Don't cram content.",
+      "Add micro-interactions to every button and card (hover lift, shadow increase)."
+    ],
+    "accessibility": [
+      "Ensure high contrast for text.",
+      "Use focus rings for keyboard navigation.",
+      "All interactive elements must have aria-labels if icon-only."
+    ],
+    "testing": [
+      "Add data-testid to all interactive elements (buttons, inputs, cards)."
+    ]
+  },
+  "instructions_to_main_agent": "1. Install 'Manrope' font. 2. Update tailwind.config.js with the new colors and border radius. 3. Create a 'Layout' component that handles the sidebar/header structure. 4. Build the 'Login' page first with the split layout. 5. Use the provided status colors for the Gatepass badges."
+}
